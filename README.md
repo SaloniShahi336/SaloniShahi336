@@ -1,45 +1,60 @@
-# Hi, I'm Saloni 👋
+# Hi, I'm Saloni Shahi
 
-**MS Business Analytics candidate @ Northeastern University** | Business Analyst with 1.5 years of experience turning messy data into decisions that move the needle.
+**Data scientist building analytics, ML models, and LLM tools people can trust.**
 
-I build end-to-end analytics solutions — from SQL pipelines and ML models to Power BI dashboards and automated workflows. Currently seeking **Summer 2026 internships** in business analytics, BI, and operations analytics.
+MS Business Analytics candidate at Northeastern University (D'Amore-McKim, GPA 3.90, graduating Dec 2026) and former Data Scientist Intern. I work across three areas:
 
----
+- **Analytics and BI:** SQL, Power BI, Tableau and Excel dashboards that teams use every week
+- **Machine learning:** classification, regression, anomaly detection and careful model validation
+- **Applied AI and LLMs:** grounded LLM apps, LLM evaluation, AI automation and agents
 
-## 🛠️ What I Work With
+Every project includes a check before anyone relies on the result: models against an independent benchmark, AI output against its source, and data against errors before it reaches leaders.
 
-**Languages & Databases**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-
-**BI & Visualization**
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-
-**Tools & Libraries**
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat)
-![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=flat&logo=google&logoColor=white)
+**Portfolio:** [salonishahi336.github.io](https://salonishahi336.github.io) · **Resume (text version):** [salonishahi336.github.io/ats.html](https://salonishahi336.github.io/ats.html)
 
 ---
 
-## 📂 Featured Projects
+## Featured projects
 
-| Project | Tools | Highlight |
-|---|---|---|
-| [🛒 Retail Promotion Impact & Revenue Driver Analysis](#) | Python, R, A/B Testing | $236/day statistically significant promotional lift |
-| [📦 E-Commerce Delivery Delay & SLA Breach Prediction](#) | Python, SQL, XGBoost | 96.4% accuracy · 0.93 ROC-AUC · 59+ features |
-| [🎵 Spotify Track Insights — Power BI Dashboard](#) | Power BI, DAX, Power Query | Interactive dashboard across 14,000+ tracks |
-| [🤖 Automated Startup Funding Intelligence Pipeline](#) | Apps Script, Gemini, RSS | 90% reduction in manual research time |
+| Project | Type | What it does | Result |
+|---|---|---|---|
+| **UDS Survey Insight Chatbot** (team practicum, private client code) | AI | Grounded LLM chatbot for Northeastern's Provost office. Code filters and counts survey comments, then an LLM summarizes only verified figures. | 23,236 comments searchable; 6 of 6 benchmark questions passed |
+| [Fraud Detection Model](https://github.com/SaloniShahi336/fraud-detection-prediction) | ML | Random Forest and XGBoost on about 590,000 IEEE-CIS transactions, with SMOTE for heavy class imbalance | 0.926 ROC-AUC |
+| [Equity Portfolio Risk Pipeline](https://github.com/SaloniShahi336/Equity-Portfolio-Risk-Performance-Analytics-Pipeline) | Data Engineering, ML | Databricks medallion pipeline over 62,750 records for 50 equities; Sharpe, Beta and VaR in Spark SQL; Isolation Forest; Tableau dashboard | $100 grew to $442 with Max-Sharpe weights vs $213 equal weight |
+| Gen AI Workflow Automation | AI | Gemini API in Google Apps Script classifying items from 10 daily sources, with every output validated against its source | 90% less manual processing |
+| Claude Code Job Search Agent | AI | Personal agent built from a written spec that screens job postings for skill fit using encoded scoring rules | Poor-fit roles skipped before applying |
+| [Promotional Effectiveness (A/B Testing)](https://github.com/SaloniShahi336/retail-promotion-analysis) | Analytics | A/B tests on about 26,000 transactions against a holdout baseline, significance tested in Python and R | $236 steady daily lift |
+
+**More on GitHub:** [Delivery Delay and SLA Breach Prediction](https://github.com/SaloniShahi336/Delivery-Delay-and-SLA-Breach-Analysis) (XGBoost, 0.93 ROC-AUC on 125K+ orders) · [Houston FOG Disposal Market Evaluation](https://github.com/SaloniShahi336/Houston-FOG-Disposal-Market-Evaluation) (geospatial analysis, Folium) · [Spotify Power BI Dashboard](https://github.com/SaloniShahi336/spotify-powerbi-dashboard) (Power BI, DAX, 62K+ tracks)
 
 ---
 
-## 📬 Let's Connect
+## Experience
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/saloni-shahi)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:shahi.sal@northeastern.edu)
+- **Teaching Assistant**, MISM 2510 Fundamentals of Information Analytics, Northeastern University (Sep 2026 to present). Coach 40 undergraduates on SQL and analytics.
+- **Data Scientist Intern**, Clarence Capital Partners, supporting BlueGate Infrastructure (Jun 2026 to Sep 2026). Built a Ridge and Elastic Net demand model validated within 3.6% of a separate Census check; caught an 11,124-record data error with SQL; built a Power BI dashboard narrowing 330 providers to 23 active competitors.
+- **Associate Business Analyst**, WebCraft IT Solutions (Jul 2024 to Jul 2025). Built 20+ SQL and Power BI dashboards across 15 zones, cutting manual rework by 40%.
+- **Quality Assurance Intern**, Tecwork Global Services (Apr 2024 to Jun 2024). UAT and regression testing across 3 Agile sprints.
 
-> 💼 Open to Summer 2026 internships in business analytics, BI, and supply chain analytics · F-1/CPT eligible
+---
+
+## Skills
+
+| Area | Tools |
+|---|---|
+| Machine Learning | scikit-learn, XGBoost, Random Forest, Ridge and Elastic Net, Isolation Forest, SMOTE, cross validation, feature engineering |
+| AI and LLMs | LLM app grounding, prompt engineering, LLM evaluation (Inspect-style), OpenAI-compatible APIs, Gemini API, Claude Code, Hugging Face Transformers, PyTorch, NLP |
+| Data Engineering | Databricks, Spark, Spark SQL, Delta Lake, medallion pipelines, Snowflake, Microsoft Fabric |
+| Analytics and BI | SQL, Python (pandas, NumPy), R, Power BI, Tableau, Excel (VBA), A/B testing |
+| Geospatial | ArcGIS Pro, QGIS, Folium, geopy, OpenStreetMap, Google Earth Pro |
+| Other | Git, GitHub, React, Google Apps Script |
+
+---
+
+## Contact
+
+Open to Data Scientist, Data Analyst, ML Engineer, AI Engineer and Analytics Engineer roles. Based in Boston, MA and open to relocating anywhere in the US.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-16697A?style=flat&logoColor=white)](https://salonishahi336.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahi-saloni)
+[![Email](https://img.shields.io/badge/Email-shahi.sal%40northeastern.edu-FFA62B?style=flat&logo=gmail&logoColor=black)](mailto:shahi.sal@northeastern.edu)
