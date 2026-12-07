@@ -19,20 +19,20 @@ Every project includes a check before anyone relies on the result: models agains
 | Project | Type | What it does | Result |
 |---|---|---|---|
 | **UDS Survey Insight Chatbot** (team practicum, private client code) | AI | Grounded LLM chatbot for Northeastern's Provost office. Code filters and counts survey comments, then an LLM summarizes only verified figures. | 23,236 comments searchable; 6 of 6 benchmark questions passed |
+| **NOVICA Customer Health Dashboard** (MSBA capstone, client work under NDA) | Analytics | Browser dashboard that reads Amazon Seller Central exports, flags at-risk products with transparent rules, explains the cause and ranks fixes by sales at stake | Flags matched customer complaints (1.7x more complaint topics, p = 0.01) |
 | [Fraud Detection Model](https://github.com/SaloniShahi336/fraud-detection-prediction) | ML | Random Forest and XGBoost on about 590,000 IEEE-CIS transactions, with SMOTE for heavy class imbalance | 0.926 ROC-AUC |
 | [Equity Portfolio Risk Pipeline](https://github.com/SaloniShahi336/Equity-Portfolio-Risk-Performance-Analytics-Pipeline) | Data Engineering, ML | Databricks medallion pipeline over 62,750 records for 50 equities; Sharpe, Beta and VaR in Spark SQL; Isolation Forest; Tableau dashboard | $100 grew to $442 with Max-Sharpe weights vs $213 equal weight |
 | Gen AI Workflow Automation | AI | Gemini API in Google Apps Script classifying items from 10 daily sources, with every output validated against its source | 90% less manual processing |
-| Claude Code Job Search Agent | AI | Personal agent built from a written spec that screens job postings for skill fit using encoded scoring rules | Poor-fit roles skipped before applying |
 | [Promotional Effectiveness (A/B Testing)](https://github.com/SaloniShahi336/retail-promotion-analysis) | Analytics | A/B tests on about 26,000 transactions against a holdout baseline, significance tested in Python and R | $236 steady daily lift |
 
-**More on GitHub:** [Delivery Delay and SLA Breach Prediction](https://github.com/SaloniShahi336/Delivery-Delay-and-SLA-Breach-Analysis) (XGBoost, 0.93 ROC-AUC on 125K+ orders) · [Houston FOG Disposal Market Evaluation](https://github.com/SaloniShahi336/Houston-FOG-Disposal-Market-Evaluation) (geospatial analysis, Folium) · [Spotify Power BI Dashboard](https://github.com/SaloniShahi336/spotify-powerbi-dashboard) (Power BI, DAX, 62K+ tracks)
+**More on GitHub:** [Delivery Delay and SLA Breach Prediction](https://github.com/SaloniShahi336/Delivery-Delay-and-SLA-Breach-Analysis) (XGBoost, 0.93 ROC-AUC on 125K+ orders) · [Spotify Power BI Dashboard](https://github.com/SaloniShahi336/spotify-powerbi-dashboard) (Power BI, DAX, 62K+ tracks)
 
 ---
 
 ## Experience
 
-- **Teaching Assistant**, MISM 2510 Fundamentals of Information Analytics, Northeastern University (Sep 2026 to present). Coach 40 undergraduates on SQL and analytics.
-- **Data Scientist Intern**, Clarence Capital Partners, supporting BlueGate Infrastructure (Jun 2026 to Sep 2026). Built a Ridge and Elastic Net demand model validated within 3.6% of a separate Census check; caught an 11,124-record data error with SQL; built a Power BI dashboard narrowing 330 providers to 23 active competitors.
+- **Teaching Assistant**, MISM 2510 Fundamentals of Information Analytics, Northeastern University (Sep 2026 to Dec 2026). Coached 40 undergraduates on SQL and analytics and graded 11 assignments with written feedback.
+- **Data Scientist Intern**, Clarence Capital Partners, supporting BlueGate Infrastructure (Jun 2026 to Sep 2026). Screened over 970,000 parcels in county GIS layers down to 17 sites; built a Ridge and Elastic Net demand model validated within 3.6% of an independent Census check; caught an 11,124-record coordinate error with SQL; published a Power BI dashboard narrowing 330 providers to 23 active competitors; modeled 4 acquisition scenarios on EBITDA, IRR and DSCR.
 - **Associate Business Analyst**, WebCraft IT Solutions (Jul 2024 to Jul 2025). Built 20+ SQL and Power BI dashboards across 15 zones, cutting manual rework by 40%.
 - **Quality Assurance Intern**, Tecwork Global Services (Apr 2024 to Jun 2024). UAT and regression testing across 3 Agile sprints.
 
