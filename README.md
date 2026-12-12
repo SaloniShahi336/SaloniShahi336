@@ -2,7 +2,7 @@
 
 **Data scientist building analytics, ML models, and LLM tools people can trust.**
 
-Master's in Business Analytics from Northeastern University (D'Amore-McKim, GPA 3.90, December 2026) and former Data Scientist Intern. I work across three areas:
+Completing a Master's in Business Analytics at Northeastern University (D'Amore-McKim, GPA 3.90, graduating December 2026) and former Data Scientist Intern. I work across three areas:
 
 - **Analytics and BI:** SQL, Power BI, Tableau and Excel dashboards that teams use every week
 - **Machine learning:** classification, regression, anomaly detection and careful model validation
@@ -33,7 +33,7 @@ Every project includes a check before anyone relies on the result: models agains
 
 - **Teaching Assistant**, MISM 2510 Fundamentals of Information Analytics, Northeastern University (Sep 2026 to Dec 2026). Coached 40 undergraduates on SQL and analytics and graded 11 assignments with written feedback.
 - **Data Scientist Intern**, Clarence Capital Partners, supporting BlueGate Infrastructure (Jun 2026 to Sep 2026). Screened over 970,000 parcels in county GIS layers down to 17 sites; built a Ridge and Elastic Net demand model validated within 3.6% of an independent Census check; caught an 11,124-record coordinate error with SQL; published a Power BI dashboard narrowing 330 providers to 23 active competitors; modeled 4 acquisition scenarios on EBITDA, IRR and DSCR.
-- **Associate Business Analyst**, WebCraft IT Solutions (Jul 2024 to Jul 2025). Built 20+ SQL and Power BI dashboards across 15 zones, cutting manual rework by 40%.
+- **Associate Business Analyst**, WebCraft IT Solutions (Jul 2024 to Jul 2025). Built over 20 SQL and Power BI dashboards across 15 zones, cutting manual rework by 40%.
 - **Quality Assurance Intern**, Tecwork Global Services (Apr 2024 to Jun 2024). UAT and regression testing across 3 Agile sprints.
 
 ---
