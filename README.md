@@ -23,7 +23,7 @@ Every project includes a check before anyone relies on the result: models agains
 | [Fraud Detection Model](https://github.com/SaloniShahi336/fraud-detection-prediction) | ML | Random Forest and XGBoost on about 590,000 IEEE-CIS transactions, with SMOTE for heavy class imbalance | 0.926 ROC-AUC |
 | [Equity Portfolio Risk Pipeline](https://github.com/SaloniShahi336/Equity-Portfolio-Risk-Performance-Analytics-Pipeline) | Data Engineering, ML | Databricks medallion pipeline over 62,750 records for 50 equities; Sharpe, Beta and VaR in Spark SQL; Isolation Forest; Tableau dashboard | $100 grew to $442 with Max-Sharpe weights vs $213 equal weight |
 | Gen AI Workflow Automation | AI | Gemini API in Google Apps Script classifying items from 10 daily sources, with every output validated against its source | 90% less manual processing |
-| [Promotional Effectiveness (A/B Testing)](https://github.com/SaloniShahi336/retail-promotion-analysis) | Analytics | A/B tests on about 26,000 transactions against a holdout baseline, significance tested in Python and R | $236 steady daily lift |
+| [Retail Promotion Analysis](https://github.com/SaloniShahi336/retail-promotion-analysis) | Analytics | Meal-deal test on 26,000 transactions: a two-store t-test was not significant (p = 0.14), so a 200-store multiple regression controlled for location, size and other factors | $420 daily revenue lift (p < 0.001, adjusted R² 0.56) |
 
 **More on GitHub:** [Delivery Delay and SLA Breach Prediction](https://github.com/SaloniShahi336/Delivery-Delay-and-SLA-Breach-Analysis) (XGBoost, 0.93 ROC-AUC on 125K+ orders) · [Spotify Power BI Dashboard](https://github.com/SaloniShahi336/spotify-powerbi-dashboard) (Power BI, DAX, 62K+ tracks)
 
