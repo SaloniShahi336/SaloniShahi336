@@ -18,7 +18,7 @@ Every project includes a check before anyone relies on the result: models agains
 
 | Project | Type | What it does | Result |
 |---|---|---|---|
-| **UDS Survey Insight Chatbot** (team practicum, private client code) | AI | Grounded LLM chatbot for Northeastern's Provost office. Code filters and counts survey comments, then an LLM summarizes only verified figures. | 23,236 comments searchable; 6 of 6 benchmark questions passed |
+| **UDS Survey Insight Chatbot** (team practicum, I led version 2; private client code) | AI | Grounded RAG chatbot for Northeastern's Provost office. Code computes every metric, BM25 retrieves quotes, Gemini and Gemma LLMs summarize only verified figures, and every answer is validated. | 23,236 comments queryable; 134 of 134 automated checks pass |
 | **NOVICA Customer Health Dashboard** (MSBA capstone, client work under NDA) | Analytics | Browser dashboard that reads Amazon Seller Central exports, flags at-risk products with transparent rules, explains the cause and ranks fixes by sales at stake | Flags matched customer complaints (1.7x more complaint topics, p = 0.01) |
 | [Fraud Detection Model](https://github.com/SaloniShahi336/fraud-detection-prediction) | ML | Random Forest and XGBoost on about 590,000 IEEE-CIS transactions, with SMOTE for heavy class imbalance | 0.926 ROC-AUC |
 | [Equity Portfolio Risk Pipeline](https://github.com/SaloniShahi336/Equity-Portfolio-Risk-Performance-Analytics-Pipeline) | Data Engineering, ML | Databricks medallion pipeline over 62,750 records for 50 equities; Sharpe, Beta and VaR in Spark SQL; Isolation Forest; Tableau dashboard | $100 grew to $442 with Max-Sharpe weights vs $213 equal weight |
@@ -43,7 +43,7 @@ Every project includes a check before anyone relies on the result: models agains
 | Area | Tools |
 |---|---|
 | Machine Learning | scikit-learn, XGBoost, Random Forest, Ridge and Elastic Net, Isolation Forest, SMOTE, cross validation, feature engineering |
-| AI and LLMs | LLM app grounding, prompt engineering, LLM evaluation (Inspect-style), OpenAI-compatible APIs, Gemini API, Claude Code, Hugging Face Transformers, PyTorch, NLP |
+| AI and LLMs | RAG, LLM app grounding, semantic search, BM25, sentence-transformers, prompt engineering, LLM evaluation (Inspect-style), OpenAI-compatible APIs, Gemini API, Claude Code, Hugging Face Transformers, PyTorch, NLP |
 | Data Engineering | Databricks, Spark, Spark SQL, Delta Lake, medallion pipelines, Snowflake, Microsoft Fabric |
 | Analytics and BI | SQL, Python (pandas, NumPy), R, Power BI, Tableau, Excel (VBA), A/B testing |
 | Geospatial | ArcGIS Pro, QGIS, Folium, geopy, OpenStreetMap, Google Earth Pro |
